@@ -369,7 +369,24 @@ export function GenerationPanel() {
       </div>
 
       <div className="mt-3 flex flex-wrap items-center gap-2">
+        <div className="w-52">
+          <span className="mb-1 block text-[10px] font-medium uppercase tracking-wider text-muted-foreground">
+            Model Gambar
+          </span>
+          <Select value="flux2">
+            <SelectTrigger aria-label="Model gambar">
+              <SelectValue />
+            </SelectTrigger>
+            <SelectContent>
+              <SelectItem value="flux2">FLUX.2 — Gambar Diam</SelectItem>
+            </SelectContent>
+          </Select>
+        </div>
+
         <div className="w-60">
+          <span className="mb-1 block text-[10px] font-medium uppercase tracking-wider text-muted-foreground">
+            Model Video
+          </span>
           <Select
             value={model}
             onValueChange={(v) => setModel(v as 'aura' | 'genesis' | 'ultra')}
